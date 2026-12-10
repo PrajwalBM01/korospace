@@ -6,6 +6,11 @@
   "engines": {
     "node": ">=22"
   },
+  "overrides": {
+    "@prisma/config@7.10.1": {
+      "effect": "3.22.6"
+    }
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
